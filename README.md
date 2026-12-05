@@ -2,7 +2,7 @@
 
 A full-stack **Lead Management System** built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Recharts**, and **Supabase** (Auth + PostgreSQL + Row Level Security). Designed with a premium warm brown/cream aesthetic.
 
-- **Live Application:** [Insert Vercel Link Here]
+- **Live Application:** http://leadflow-l0b3fv8wl-labdhi4.vercel.app/
 - **GitHub Repository:** https://github.com/LabdhiiShah/Lead-Management-System
 
 ---
